@@ -23,7 +23,7 @@ image:
   repository: octopussamples/octopub-frontend
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "20251209.489.1"
+  tag: "20251210.491.1"
 
 network:
   port: 8080
